@@ -35,14 +35,14 @@
               <span>Check In Date</span>
               <span class="date-box">
                 <input type="date" id="checkin" min="${minimumDate}" required>
-                <strong id="checkinLabel">(calendar)</strong>
+                <strong id="checkinLabel">Select a date</strong>
               </span>
             </label>
             <label class="date-choice">
               <span>Check Out Date</span>
               <span class="date-box">
                 <input type="date" id="checkout" min="${minimumDate}" required>
-                <strong id="checkoutLabel">(calendar)</strong>
+                <strong id="checkoutLabel">Select a date</strong>
               </span>
             </label>
             <section class="booking-total">
@@ -87,7 +87,7 @@
 
         if (checkOut.value && checkOut.value <= checkIn.value) {
           checkOut.value = "";
-          checkOutLabel.textContent = "(calendar)";
+          checkOutLabel.textContent = "Select a date";
         }
       }
 
